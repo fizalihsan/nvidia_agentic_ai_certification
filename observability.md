@@ -55,7 +55,8 @@ It is most useful when classes are imbalanced and you care about balancing false
 
 In F1, **recall** measures “how many of the actual positives the model successfully caught.”
 
-Formally,  
+Formally, 
+
 $$
 \text{Recall} = \frac{\text{True Positives}}{\text{True Positives} + \text{False Negatives}}
 $$
